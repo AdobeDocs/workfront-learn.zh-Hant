@@ -19,7 +19,7 @@ ht-degree: 80%
 >[!VIDEO](https://video.tv.adobe.com/v/3420986/?quality=12&learn=on&enablevpops=1)
 
 
-關於如何建立「期間類型和任務限制」視圖的資訊，請參閱「[建立基本視圖](https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view#activity-3-create-a-duration-types-and-task-constraints-view)」中的「**期間類型和任務限制視圖**」活動。
+關於如何建立「期間類型和任務限制」視圖的資訊，請參閱「[建立基本視圖](https://experienceleague.adobe.com/zh-hant/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view#activity-3-create-a-duration-types-and-task-constraints-view)」中的「**期間類型和任務限制視圖**」活動。
 
 有關期間類型的詳細資料，請參閱「[任務期間和期間類型](https://experienceleague.adobe.com/docs/workfront/using/manage-work/tasks/task-duration-and-duration-types/task-duration-duration-type.html?lang=zh-Hant)」。
 
