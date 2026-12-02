@@ -28,13 +28,11 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 autotag-review: '2026-05-06T02:12:30.619Z'
-source-git-commit: 03d522789acef5234d60733543ad10bf4bb8e092
+source-git-commit: f03009abbb6bf1d008b3ff708ab196a1aefd91ef
 workflow-type: tm+mt
-source-wordcount: 736
-ht-degree: 90%
-
+source-wordcount: '738'
+ht-degree: 89%
 ---
-
 # 探索Workfront中檢視的基本文字模式
 
 
@@ -59,7 +57,7 @@ ht-degree: 90%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3470799/?captions=chi_hant&quality=12&learn=on&enablevpops=0)
 
-## 「了解視圖的基本文字模式」活動
+## 「在Workfront中瀏覽檢視的基本文字模式」活動
 
 ### 任務 - 4 層父系檢視
 
